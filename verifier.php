@@ -40,12 +40,3 @@ if ($utilisateur && password_verify($motdepasse, $utilisateur["mot_de_passe"])) 
     <?php include "inc/pied.php"; ?>
   </body>
 </html>
-
-
-    <h1>Espace salariés</h1>
-    <p class="erreur">Identifiant ou mot de passe incorrect.</p>
-    <p><a href="connexion.php">Réessayer</a></p>
-
-    <?php include "inc/pied.php"; ?>
-  </body>
-</html>
