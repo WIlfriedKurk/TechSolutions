@@ -11,22 +11,16 @@ nav {
 }
 .menu {
   display: flex;
+  text-align: center;
+  li:first-child,
+  li:last-child ,
+  margin-right: auto;   /* liens au milieu de la hauteur du logo */
   list-style: none;
   gap: 30px;
   padding: 0;
   margin: 0;
 }
 
-.gris {
-    background-color: #9DB5B2;
-}
-.menu {
-    display: flex;
-    list-style: none;
-    gap: 30px;
-    padding: 0;
-    margin: 0;
-}
 #pied {
     text-align: center; 
 }
@@ -54,4 +48,12 @@ nav {
 .bouton-supprimer {
   background-color: #b03a2e;
   padding: 5px 12px;
-}s
+}
+body {
+    background-color: #c5ccd3;
+    font-family: sans-serif;
+    font-style: italic;
+}
+.index {
+    background-color: blue;
+}

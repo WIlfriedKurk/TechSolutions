@@ -8,7 +8,7 @@
    </head>
    <body>
         <?php include "inc/menu.php"; ?>
-      <p><h4>Une question ? Appelez-nous</p></h4>
+      <h1>Une question ? Appelez-nous</h1> 
       <p>Nos coordonnées</p>
       <p><strong>Téléphone :</strong> <?php echo $telephone; ?></p>
     <p><strong>Adresse :</strong> <?php echo $adresse; ?></p>

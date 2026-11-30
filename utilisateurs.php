@@ -31,6 +31,7 @@ $utilisateurs = $requete->fetchAll();
 <h1>Gestion des utilisateurs</h1>
 <p>« Les comptes du personnel »</p>
 <p>nombres de comptes : <?php echo count($utilisateurs); ?> </p>
+<a href="ajouter.php">Ajouter un compte</a>
 <table>
       <tr>
         <th>Prénom</th>
@@ -53,6 +54,6 @@ $utilisateurs = $requete->fetchAll();
         </td>
       </tr>
       <?php } ?>
-      <a href=espace.php>Retour à mon espace</a>
     </table>
+    <a href="espace.php">Retour à mon espace</a>
 <?php include "inc/pied.php"; ?>

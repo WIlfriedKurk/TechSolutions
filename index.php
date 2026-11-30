@@ -16,7 +16,7 @@
 <p> Soit <?php echo date("Y") - $creation; ?> ans d'expérience au service des entreprises de la région.</p>
 <H3>Pourquoi nous choisir ?</H3>
 <p>Une équipe locale, qui se déplace chez vous. Une réponse rapide en cas de panne. Des tarifs clairs, sans surprise.</p>
-<H3>nos services</H3>
+<H3>Nos services</H3>
 <p>Tout ce dont votre entreprise a besoin</p>
 <H3>Ce que nous faisons</H3>
 <p>La maintenance des postes de travail. L'installation et le suivi des réseaux. La sauvegarde des données. L'assistance aux utilisateurs par téléphone.</p>
