@@ -8,19 +8,18 @@ nav {
   color: #ffffff;
   font-weight: bold;
   text-decoration: none;
+  background-color: #123c63;
 }
 .menu {
   display: flex;
   text-align: center;
-  li:first-child,
-  li:last-child ,
-  margin-right: auto;   /* liens au milieu de la hauteur du logo */
   list-style: none;
+  align-items: center;
   gap: 30px;
   padding: 0;
-  margin: 0;
+  margin: 0
+  font-color: #;
 }
-
 #pied {
     text-align: center; 
 }
@@ -50,10 +49,42 @@ nav {
   padding: 5px 12px;
 }
 body {
-    background-color: #c5ccd3;
-    font-family: sans-serif;
-    font-style: italic;
+    background-color: #f2f2f2;
 }
-.index {
-    background-color: blue;
+
+nav>h1 {
+    background-color: #208aae;
+    display: inline-block;
+
 }
+
+#toto>h1 {
+    background-color: #208aae;
+    display: inline-block;
+}
+table {
+    border-collapse: double;
+    width: 100%;
+    margin-top: 20px;
+}
+th {
+    background-color: #015d63;
+    color: #ffffff;
+    padding: 8px;
+}
+td {
+    text-align: center;
+    color: #000000;
+    padding: 8px;
+}
+.lien-actif {
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+  background-color: #015d63;
+}
+
+.lineaire-simple {
+  background: linear-gradient(#133C63, #DCEBF5);
+}
+

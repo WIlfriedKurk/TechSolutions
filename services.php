@@ -15,14 +15,26 @@ $tva = 20;
      <link rel="stylesheet" href="css/Style.css"
    </head>
    <body>
-        <?php include "inc/menu.php"; ?>
+     <div class="lineaire-simple">
+    <nav>
+     <ul class="menu";>
+    <h1><li><img src="images/logo.png"></li></h1>
+    <h1><li><a class="lien-menu" href="index.php">Accueil</a></li></h1>
+    <h1><li><a class="lien-actif" href="services.php">Nos services</a></li></h1>
+    <h1><li><a class="lien-menu" href="entreprise.php">L'entreprise</a></li></h1>
+    <h1><li><a class="lien-menu" href="contact.php">Contact</a></li></h1>
+    <h1><li><a class="lien-menu" href="actualite.php">Actualités</a></li></h1>
+    <h1><li><a class="lien-menu" href="connexion.php">Espace salariés</a></li></h1>
+  </ul>
+</nav>
+<div id="toto">
       <h1>Nos services</h1>
       <p>Tout ce dont votre entreprise a besoin</p>
-      <table width="100%" border="1">
-        <tr class="gris"> <th width="25%" valign=top>Formule</th>
-        <th width="50%" valign=top>Ce qui est compris</th>
-        <th width="25%" valign=top>Tarif HT</th>
-        <th width="25%" valign=top>Tarif TTC</th>
+      <table border="1">
+        <tr class="gris"> <th width="200px" valign=top>Formule</th>
+        <th width="200px" valign=top>Ce qui est compris</th>
+        <th width="200px" valign=top>Tarif HT</th>
+        <th width="200px" valign=top>Tarif TTC</th>
       </tr> 
       <tr>
         <td>Essentiel</td>
@@ -44,4 +56,8 @@ $tva = 20;
       </tr>
     </table>
     <p> TVA au taux de 20%</p>
-    <?php include "inc/pied.php"; ?>  
+
+    <?php include "inc/pied.php"; ?>
+    </div>
+  </body>
+</html>

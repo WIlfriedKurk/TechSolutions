@@ -10,6 +10,10 @@ if ($_SESSION["role"] != "admin") {
     header("Location: espace.php");
     exit;
 }
+if (!isset($_POST["confirmation"])) {
+    header("Location: utilisateurs.php");
+    exit;
+}
 
 require "inc/bdd.php";
 

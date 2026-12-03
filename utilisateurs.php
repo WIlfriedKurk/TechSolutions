@@ -27,7 +27,18 @@ $utilisateurs = $requete->fetchAll();
      <link rel="stylesheet" href="css/style.css">
    </head>
    <body>
-<?php include "inc/menu.php"; ?>
+  <div class="lineaire-simple">
+    <nav>
+     <ul class="menu";>
+    <h1><li><img src="images/logo.png"></li></h1>
+    <h1><li><a class="lien-menu" href="index.php">Accueil</a></li></h1>
+    <h1><li><a class="lien-menu" href="services.php">Nos services</a></li></h1>
+    <h1><li><a class="lien-menu" href="entreprise.php">L'entreprise</a></li></h1>
+    <h1><li><a class="lien-menu" href="contact.php">Contact</a></li></h1>
+    <h1><li><a class="lien-menu" href="actualite.php">Actualités</a></li></h1>
+    <h1><li><a class="lien-menu" href="connexion.php">Espace salariés</a></li></h1>
+  </ul>
+</nav>
 <h1>Gestion des utilisateurs</h1>
 <p>« Les comptes du personnel »</p>
 <p>nombres de comptes : <?php echo count($utilisateurs); ?> </p>
@@ -47,13 +58,24 @@ $utilisateurs = $requete->fetchAll();
         <td><?php echo $u["service"]; ?></td>
         <td><?php echo $u["role"]; ?></td>
         <td>
-          <form action="supprimer.php" method="post">
-            <input type="hidden" name="id" value="<?php echo $u["id"]; ?>">
-            <button type="submit" class="bouton-supprimer">Supprimer</button>
-          </form>
+<?php if ($u["role"] === "admin") { ?>
+            <em>Protégé</em>
+          <?php } else { ?>
+            <form action="supprimer.php" method="post">
+              <input type="hidden" name="id" value="<?php echo (int) $u["id"]; ?>">
+              <label>
+                <input type="checkbox" name="confirmation" value="1" required>
+                Je confirme
+              </label>
+              <button type="submit" class="bouton-supprimer">Supprimer</button>
+            </form>
+            <?php } ?>
         </td>
       </tr>
       <?php } ?>
     </table>
     <a href="espace.php">Retour à mon espace</a>
 <?php include "inc/pied.php"; ?>
+</div>
+</body>
+</html>
