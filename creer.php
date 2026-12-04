@@ -44,8 +44,20 @@ if (!$existant) {
      <link rel="stylesheet" href="css/style.css">
    </head>
    <body>
-    <?php include "inc/menu.php"; ?>
+     <nav>
+     <ul class="menu";>
+    <h1><li><img src="images/logo.png"></li></h1>
+    <h1><li><a class="lien-menu" href="index.php">Accueil</a></li></h1>
+    <h1><li><a class="lien-menu" href="services.php">Nos services</a></li></h1>
+    <h1><li><a class="lien-menu" href="entreprise.php">L'entreprise</a></li></h1>
+    <h1><li><a class="lien-menu" href="contact.php">Contact</a></li></h1>
+    <h1><li><a class="lien-menu" href="actualite.php">Actualités</a></li></h1>
+    <h1><li><a class="lien-menu" href="connexion.php">Espace salariés</a></li></h1>
+  </ul>
+</nav>
     <h1>Ajouter un compte</h1>
     <p class="erreur">Cet identifiant est déjà utilisé.</p>
     <a href="ajouter.php">Recommencer</a>
     <?php include "inc/pied.php"; ?>
+    </body>
+</html>

@@ -27,7 +27,6 @@ $utilisateurs = $requete->fetchAll();
      <link rel="stylesheet" href="css/style.css">
    </head>
    <body>
-  <div class="lineaire-simple">
     <nav>
      <ul class="menu";>
     <h1><li><img src="images/logo.png"></li></h1>

@@ -17,7 +17,7 @@ include "inc/infos.php";
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
-     <div class="lineaire-simple">
+    <div class="espacesfond">
    <nav>
   <ul class="menu";>
     <h1><li><img src="images/logo.png"></li></h1>
@@ -27,9 +27,9 @@ include "inc/infos.php";
     <h1><li><a class="lien-menu" href="contact.php">Contact</a></li></h1>
     <h1><li><a class="lien-menu" href="actualite.php">Actualités</a></li></h1>
     <h1><li><a class="lien-actif" href="connexion.php">Espace salariés</a></li></h1>
+    <h1><li><a class="lien-menu" href="client.php">Espace clients</a></li></h1>
   </ul>
 </nav>
-<div id="toto">
 
     <h1>Mon espace</h1>
     <p class="slogan">Bonjour <?php echo $_SESSION["prenom"] . " " . $_SESSION["nom"]; ?> !</p>
@@ -39,6 +39,7 @@ include "inc/infos.php";
      <?php if ($_SESSION["role"] == "admin") { ?>
       <p><a href="utilisateurs.php">Gérer les utilisateurs</a></p>
     <?php } ?>
+    <a href="messages.php">Voir les messages reçus</a>
     <p><a href="deconnexion.php">Se déconnecter</a></p>
 
     <?php include "inc/pied.php"; ?>

@@ -18,7 +18,6 @@ require "inc/bdd.php";
      <link rel="stylesheet" href="css/Style.css">
    </head>
    <body>
-      <div class="lineaire-simple">
    <nav>
   <ul class="menu";>
     <h1><li><img src="images/logo.png"></li></h1>
@@ -28,12 +27,12 @@ require "inc/bdd.php";
     <h1><li><a class="lien-menu" href="contact.php">Contact</a></li></h1>
     <h1><li><a class="lien-menu" href="actualite.php">Actualités</a></li></h1>
     <h1><li><a class="lien-actif" href="connexion.php">Espace salariés</a></li></h1>
+    <h1><li><a class="lien-menu" href="client.php">Espace clients</a></li></h1>
   </ul>
 </nav>
-<div id="toto">  
 
      <h1>Espace salariés</h1>
-     <h2 font-weight="bold" style="color: orange;">Connectez-vous avec votre identifiant</h2>
+     <h2>Connectez-vous avec votre identifiant</h2>
 <form action="verifier.php" method="post" class="formulaire" >
         <label for="identifiant">Identifiant</label><br>
         <input type="text" id="identifiant" name="identifiant" required>

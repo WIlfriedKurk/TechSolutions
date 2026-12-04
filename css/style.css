@@ -2,6 +2,7 @@ nav {
   background-color: #123c63;
   padding: 12px 20px;
   margin-top: 20px;
+  width: 100%;
 }
 
 .lien-menu {
@@ -35,7 +36,6 @@ nav {
     font-color: #c5CCD3;
 }
 .button {
-    font-color: #e67e22;
     font-weight: bold;
     border: 0px;
     padding: 10px 20px;
@@ -48,8 +48,40 @@ nav {
   background-color: #b03a2e;
   padding: 5px 12px;
 }
-body {
-    background-color: #f2f2f2;
+.indexfond{
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
+}
+.servicesfond{
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
+}
+.entreprisefond{
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
+}
+.contactfond{
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
+}
+.actualitefond{
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
+}
+.espacesfond{
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
+}
+.espacecfond{
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
 }
 
 nav>h1 {
@@ -58,24 +90,21 @@ nav>h1 {
 
 }
 
-#toto>h1 {
-    background-color: #208aae;
-    display: inline-block;
-}
 table {
     border-collapse: double;
-    width: 100%;
+    width: 50%;
     margin-top: 20px;
 }
 th {
     background-color: #015d63;
-    color: #ffffff;
+    color: #000000 ;
     padding: 8px;
 }
 td {
     text-align: center;
     color: #000000;
     padding: 8px;
+    font-color: #ffffff;
 }
 .lien-actif {
   color: #ffffff;
@@ -84,7 +113,9 @@ td {
   background-color: #015d63;
 }
 
-.lineaire-simple {
-  background: linear-gradient(#133C63, #DCEBF5);
+p {
+    font-size: 20px;
+    line-height:1;
+    color: #000000;
 }
 

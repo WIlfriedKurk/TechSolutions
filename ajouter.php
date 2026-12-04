@@ -25,7 +25,17 @@ require "inc/bdd.php";
      <link rel="stylesheet" href="css/style.css">
    </head>
    <body>
-    <?php include "inc/menu.php"; ?>
+    <nav>
+     <ul class="menu";>
+    <h1><li><img src="images/logo.png"></li></h1>
+    <h1><li><a class="lien-menu" href="index.php">Accueil</a></li></h1>
+    <h1><li><a class="lien-menu" href="services.php">Nos services</a></li></h1>
+    <h1><li><a class="lien-menu" href="entreprise.php">L'entreprise</a></li></h1>
+    <h1><li><a class="lien-menu" href="contact.php">Contact</a></li></h1>
+    <h1><li><a class="lien-menu" href="actualite.php">Actualités</a></li></h1>
+    <h1><li><a class="lien-menu" href="connexion.php">Espace salariés</a></li></h1>
+  </ul>
+</nav>
     <h1>Ajouter un compte</h1>
     <p style="color: orange; font-weight: bold;">Un nouveau salarié rejoint l'entreprise</p>
     <form action="ajouter-traitement.php" method="post" class="formulaire">
@@ -67,3 +77,4 @@ require "inc/bdd.php";
     <a href="utilisateurs.php">Retour à la liste des comptes</a>
     <?php include "inc/pied.php"; ?>
   </body>
+</html>

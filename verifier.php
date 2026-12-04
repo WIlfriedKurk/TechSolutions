@@ -31,7 +31,6 @@ if ($utilisateur && password_verify($motdepasse, $utilisateur["mot_de_passe"])) 
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
-     <div class="lineaire-simple">
     <nav>
      <ul class="menu";>
     <h1><li><img src="images/logo.png"></li></h1>

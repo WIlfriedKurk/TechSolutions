@@ -26,3 +26,4 @@ $requete->execute([$id]);
 // Retour à la liste, qui s'affiche sans le compte supprimé
 header("Location: utilisateurs.php");
 exit;
+?>

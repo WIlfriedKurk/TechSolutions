@@ -15,7 +15,7 @@ $tva = 20;
      <link rel="stylesheet" href="css/Style.css"
    </head>
    <body>
-     <div class="lineaire-simple">
+    <div class="servicesfond">
     <nav>
      <ul class="menu";>
     <h1><li><img src="images/logo.png"></li></h1>
@@ -25,9 +25,9 @@ $tva = 20;
     <h1><li><a class="lien-menu" href="contact.php">Contact</a></li></h1>
     <h1><li><a class="lien-menu" href="actualite.php">Actualités</a></li></h1>
     <h1><li><a class="lien-menu" href="connexion.php">Espace salariés</a></li></h1>
+    <h1><li><a class="lien-menu" href="client.php">Espace clients</a></li></h1>
   </ul>
 </nav>
-<div id="toto">
       <h1>Nos services</h1>
       <p>Tout ce dont votre entreprise a besoin</p>
       <table border="1">

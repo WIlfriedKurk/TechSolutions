@@ -49,7 +49,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     <style>.piege { display: none; }</style>
   </head>
   <body>
-    <div class="lineaire-simple">
+    <div class="contactfond">
       <nav>
         <ul class="menu">
           <h1><li><img src="images/logo.png"></li></h1>
@@ -59,10 +59,9 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
           <h1><li><a class="lien-actif" href="contact.php">Contact</a></li></h1>
           <h1><li><a class="lien-menu" href="actualite.php">Actualités</a></li></h1>
           <h1><li><a class="lien-menu" href="connexion.php">Espace salariés</a></li></h1>
+          <h1><li><a class="lien-menu" href="client.php">Espace clients</a></li></h1>
         </ul>
       </nav>
-
-      <div id="toto">
         <h1>Une question ? Appelez-nous</h1>
         <p>Nos coordonnées</p>
         <p><strong>Téléphone :</strong> <?php echo $telephone; ?></p>
@@ -83,7 +82,6 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             <td valign="top">9h00 - 12h00</td>
           </tr>
         </table>
-
         <h2>Ou écrivez-nous</h2>
 
         <?php if ($succes) { ?>
@@ -123,7 +121,9 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
           </div>
           <button type="submit">Envoyer</button>
         </form>
+        </div>
+      </div>
       <?php include "inc/pied.php"; ?>
-    </div>
+</div>
   </body>
 </html>
