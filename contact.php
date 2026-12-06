@@ -60,7 +60,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 <html lang="fr">
   <head>
     <meta charset="utf-8">
-    <title>Contact</title>
+    <title>TechSolutions : contact</title>
     <link rel="stylesheet" href="css/style.css">
     <!-- Cache le champ piège anti-robots -->
     <style>.piege { display: none; }</style>
@@ -92,7 +92,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
       <!-- ===== Horaires d'ouverture ===== -->
       <p>Nos horaires</p>
       <table border="1">
-        <tr class="gris">
+        <tr>
           <th width="200px" valign="top">Jours</th>
           <th width="200px" valign="top">Horaires</th>
         </tr>
@@ -108,8 +108,8 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
       <p>
       </p>
 
-      <!-- ===== Formulaire de contact (dans le cadre bleu .contactform) ===== -->
-      <div class = contactform>
+      <!-- ===== Formulaire de contact (dans le cadre bleu .connexionfond) ===== -->
+      <div class="connexionfond">
         <h2>Une question ? Ecrivez-nous !</h2>
 
         <!-- Message de confirmation, affiché seulement si l'envoi a réussi -->

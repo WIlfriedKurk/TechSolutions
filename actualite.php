@@ -12,7 +12,7 @@ require "inc/bdd.php";
 <html lang="fr">
   <head>
     <meta charset="utf-8">
-    <title> TechSolutions : espace salariés </title>
+    <title>TechSolutions : actualités</title>
     <link rel="stylesheet" href="css/Style.css">
   </head>
   <body>

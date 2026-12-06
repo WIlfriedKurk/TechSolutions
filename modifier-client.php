@@ -117,7 +117,7 @@ $client = $requete->fetch();
         </p>
       </form>
     </div>
-    <p style="text-align: center;"><a href="espace-client.php">Retour à mon espace</a></p>
+    <p style="text-align: center;"><a class="lien-cadre" href="espace-client.php">Retour à mon espace</a></p>
 
     <!-- Pied de page commun à tout le site -->
     <?php include "inc/pied.php"; ?>

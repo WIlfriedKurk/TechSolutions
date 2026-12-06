@@ -22,7 +22,7 @@ $equipe = $requete->fetchAll();
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
-    <!-- Fond de la page (gris clair défini dans .entreprisefond) -->
+    <!-- Fond de la page (dégradé bleu défini dans .entreprisefond) -->
     <div class="entreprisefond">
 
       <!-- ===== Menu de navigation : "L'entreprise" est la page active ===== -->
@@ -39,10 +39,9 @@ $equipe = $requete->fetchAll();
         </ul>
       </nav>
 
-      <!-- Contenu centré de la page (styles .page-entreprise dans style.css) -->
-      <div class="page-entreprise">
+      <div>
         <h1>L'entreprise</h1>
-        <p class="sous-titre">Une équipe à votre service depuis <?php echo $creation; ?></p>
+        <p>Une équipe à votre service depuis <?php echo $creation; ?></p>
         <!-- Années d'expérience = année actuelle - année de création -->
         <p>Soit <?php echo date("Y") - $creation; ?> ans d'expérience au service des entreprises de la région.</p>
 

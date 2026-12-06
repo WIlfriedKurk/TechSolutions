@@ -16,7 +16,7 @@ exit;
 <html lang="fr">
   <head>
     <meta charset="utf-8">
-    <title>Déconnexion</title>
+    <title>TechSolutions : déconnexion</title>
     <link rel="stylesheet" href="css/Style.css">
   </head>
   <body>

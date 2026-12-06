@@ -19,7 +19,7 @@ $tva = 20;         // taux de TVA en %
   <head>
     <!-- Encodage des caractères (accents) et titre de l'onglet -->
     <meta charset="utf-8">
-    <title>Texte de l'onglet</title>
+    <title>TechSolutions : nos services</title>
     <link rel="stylesheet" href="css/Style.css"
   </head>
   <body>
@@ -48,7 +48,7 @@ $tva = 20;         // taux de TVA en %
            Exemple : 60 x 120 / 100 = 72 euros -->
       <table border="1">
         <!-- Ligne d'en-tête -->
-        <tr class="gris">
+        <tr>
           <th width="200px" valign=top>Formule</th>
           <th width="200px" valign=top>Ce qui est compris</th>
           <th width="200px" valign=top>Tarif HT</th>

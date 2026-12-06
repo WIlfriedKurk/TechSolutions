@@ -26,7 +26,7 @@ require "inc/bdd.php";
 <html lang="fr">
   <head>
     <meta charset="utf-8">
-    <title>« TechSolutions : Ajouter un compte »</title>
+    <title>TechSolutions : ajouter un compte</title>
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
@@ -47,8 +47,8 @@ require "inc/bdd.php";
     <h1>Ajouter un compte</h1>
     <p style="color: orange; font-weight: bold;">Un nouveau salarié rejoint l'entreprise</p>
 
-    <!-- ===== Formulaire de création (dans le cadre bleu .contactform) ===== -->
-    <div class="contactform">
+    <!-- ===== Formulaire de création (dans le cadre bleu .connexionfond) ===== -->
+    <div class="connexionfond">
       <h2>Nouveau compte</h2>
       <!-- Les champs sont envoyés à creer.php ; "name" donne le nom utilisé dans $_POST -->
       <form action="creer.php" method="post" class="formulaire">
@@ -87,7 +87,7 @@ require "inc/bdd.php";
       </form>
     </div>
 
-    <p style="text-align: center;"><a href="utilisateurs.php">Retour à la liste des comptes</a></p>
+    <p style="text-align: center;"><a class="lien-cadre" href="utilisateurs.php">Retour à la liste des comptes</a></p>
 
     <!-- Pied de page commun à tout le site -->
     <?php include "inc/pied.php"; ?>

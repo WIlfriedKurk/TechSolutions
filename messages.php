@@ -96,8 +96,8 @@ $messages = $requete->fetchAll();
       </div>
     <?php } ?>
 
-    <a href="utilisateurs.php">Gestion des utilisateurs</a> |
-    <a href="espace.php">Retour à mon espace</a>
+    <a class="lien-cadre" href="utilisateurs.php">Gestion des utilisateurs</a> |
+    <a class="lien-cadre" href="espace.php">Retour à mon espace</a>
 
     <!-- Pied de page commun à tout le site -->
     <?php include "inc/pied.php"; ?>

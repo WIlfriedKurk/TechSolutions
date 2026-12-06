@@ -13,7 +13,7 @@ include "inc/infos.php";
     <!-- Encodage des caractères : permet d'afficher correctement les accents -->
     <meta charset="utf-8">
     <!-- Texte affiché dans l'onglet du navigateur -->
-    <title>Texte de l'onglet</title>
+    <title>TechSolutions : accueil</title>
     <!-- Feuille de style commune à tout le site -->
     <link rel="stylesheet" href="css/style.css">
   </head>
@@ -54,7 +54,7 @@ include "inc/infos.php";
       <H2>Nos formules</H2>
       <table border="1">
         <!-- Ligne d'en-tête : les titres des colonnes -->
-        <tr class="gris">
+        <tr>
           <th width=25px valign=top>Formule</th>
           <th valign=top>Ce qui est compris</th>
           <th valign=top>Tarif</th>

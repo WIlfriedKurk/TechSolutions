@@ -61,7 +61,7 @@ if ($client && password_verify($motdepasse, $client["mot_de_passe"])) {
 
     <!-- Message d'erreur (en rouge grâce à la classe .erreur) -->
     <h1 class="erreur">Identifiant ou mot de passe incorrect.</h1>
-    <p><a href="client.php">Réessayer</a></p>
+    <p><a class="lien-cadre" href="client.php">Réessayer</a></p>
 
     <!-- Pied de page commun à tout le site -->
     <?php include "inc/pied.php"; ?>

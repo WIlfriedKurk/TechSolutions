@@ -137,7 +137,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         </p>
       </form>
     </div>
-    <p style="text-align: center;">Déjà client ? <a href="client.php">Se connecter</a></p>
+    <p style="text-align: center;">Déjà client ? <a class="lien-cadre" href="client.php">Se connecter</a></p>
 
     <!-- Pied de page commun à tout le site -->
     <?php include "inc/pied.php"; ?>

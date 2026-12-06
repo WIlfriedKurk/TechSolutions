@@ -49,9 +49,10 @@ include "inc/infos.php";
       <p>Rôle : <?php echo $_SESSION["role"]; ?></p>
 
       <!-- ===== Liens (affichés comme des boutons grâce au CSS .espacesfond > p > a) ===== -->
-      <!-- Le lien "Gérer les utilisateurs" n'apparaît que pour l'administrateur -->
+      <!-- Les liens "Gérer les utilisateurs" et "Gérer les clients" n'apparaissent que pour l'administrateur -->
       <?php if ($_SESSION["role"] == "admin") { ?>
         <p><a href="utilisateurs.php">Gérer les utilisateurs</a></p>
+        <p><a href="clients.php">Gérer les clients</a></p>
       <?php } ?>
       <a href="messages.php">Voir les messages reçus</a>
       <p><a href="deconnexion.php">Se déconnecter</a></p>

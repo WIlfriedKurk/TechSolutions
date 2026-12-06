@@ -1,29 +1,9 @@
-/*
- * style.css : feuille de style commune à toutes les pages du site TechSolutions.
- *
- * Rappel :
- *   nom      → vise une balise (ex. nav, p, table)
- *   .nom     → vise une classe (ex. class="menu")
- *   #nom     → vise un identifiant (ex. id="pied")
- *   a > b    → vise b seulement s'il est directement dans a
- *
- * L'ordre des règles compte : à force égale, la dernière règle écrite l'emporte.
- */
-
-
-/* ===================================================================
-   1. Menu de navigation (bandeau bleu en haut de chaque page)
-   =================================================================== */
-
-/* Le bandeau bleu foncé */
 nav {
     background-color: #123c63;
     padding: 12px 20px;
     margin-top: 20px;
     width: 100%;
 }
-
-/* Les liens du menu (pages où l'on n'est pas) */
 .lien-menu {
     color: #ffffff;
     font-weight: bold;
@@ -58,18 +38,6 @@ nav {
     max-width: 400px;
 }
 
-.input {
-    width: 300px;
-    padding: 8px;
-    font-color: #c5CCD3;            /* "font-color" n'existe pas en CSS : cette ligne n'a pas d'effet */
-}
-
-.button {
-    font-weight: bold;
-    border: 0px;
-    padding: 10px 20px;
-}
-
 /* Messages d'erreur en rouge */
 .erreur {
     color: #b03a2e;
@@ -88,56 +56,6 @@ nav {
       Dégradé : bleu clair en haut (#009FE3) vers blanc (#ffffff)
       min-height: 100vh → le fond prend au moins toute la hauteur de l'écran
    =================================================================== */
-
-.indexfond {
-    margin: 0;
-    min-height: 100vh;
-    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
-}
-
-.servicesfond {
-    margin: 0;
-    min-height: 100vh;
-    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
-}
-
-/* Page L'entreprise : fond gris clair uni */
-.entreprisefond {
-    margin: 0;
-    min-height: 100vh;
-    background-color: #f4f5f7;
-}
-
-.contactfond {
-    margin: 0;
-    min-height: 100vh;
-    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
-}
-
-.actualitefond {
-    margin: 0;
-    min-height: 100vh;
-    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
-}
-
-/* Espace salariés */
-.espacesfond {
-    margin: 0;
-    min-height: 100vh;
-    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
-}
-
-/* Espace clients */
-.espacecfond {
-    margin: 0;
-    min-height: 100vh;
-    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
-}
-
-/* Un h1 placé directement dans le nav */
-nav > h1 {
-    background-color: #208aae;
-    display: inline-block;
 }
 
 
@@ -199,20 +117,11 @@ p {
       max-width + margin: 0 auto → cadre limité en largeur et centré
    =================================================================== */
 
-/* Connexion, inscription, modification des infos client */
+/* Connexion, inscription, contact, ajout d'un compte... */
 .connexionfond {
     background-color: #208aae;
     padding: 20px;
     border-radius: 8px;             /* coins arrondis */
-    max-width: 400px;
-    margin: 0 auto;
-    font-weight: bold;
-}
-
-/* Formulaire de contact, ajout d'un compte */
-.contactform {
-    background-color: #208aae;
-    padding: 20px;
     max-width: 400px;
     margin: 0 auto;
     font-weight: bold;
@@ -235,7 +144,8 @@ p {
    .espacesfond > a     : lien de espace.php placé directement dans la page */
 .liens-espace a,
 .espacesfond > p > a,
-.espacesfond > a {
+.espacesfond > a,
+.lien-cadre {
     display: inline-block;          /* permet d'avoir un padding comme un bouton */
     background-color: #208aae;
     color: #ffffff;
@@ -249,36 +159,18 @@ p {
 /* Au survol de la souris (:hover) : le bouton devient vert foncé */
 .liens-espace a:hover,
 .espacesfond > p > a:hover,
-.espacesfond > a:hover {
+.espacesfond > a:hover,
+.lien-cadre:hover {
     background-color: #015d63;
 }
 
 
 /* ===================================================================
-   8. Page L'entreprise : contenu centré, titres bleu foncé, texte simple
-      Toutes ces règles commencent par .page-entreprise :
-      elles ne touchent donc que cette page.
+   8. Liens de redirection (Retour, Réessayer...) : class="lien-cadre"
    =================================================================== */
 
-/* Le bloc de contenu : 900px de large maximum, centré */
-.page-entreprise {
-    max-width: 900px;
-    margin: 0 auto;
+.lien-cadre {
+    padding: 8px 14px;
+    border: 2px solid #ffffff;      /* bordure blanche */
 }
 
-/* Titres en bleu foncé */
-.page-entreprise h1,
-.page-entreprise h2 {
-    color: #123c63;
-}
-
-/* "Une équipe à votre service depuis..." en italique bleu */
-.page-entreprise .sous-titre {
-    font-style: italic;
-    color: #208aae;
-}
-
-/* Trait bleu foncé au-dessus du pied de page */
-.page-entreprise #pied {
-    border-top: 3px solid #123c63;
-}

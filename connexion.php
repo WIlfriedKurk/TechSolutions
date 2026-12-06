@@ -13,10 +13,6 @@ if (isset($_SESSION["id"])) {
     exit;
 }
 
-// Un client connecté ne peut pas être salarié en même temps
-// (true si un client est connecté, false sinon)
-$clientConnecte = isset($_SESSION["client_id"]);
-
 // Informations de l'entreprise et connexion à la base
 include "inc/infos.php";
 require "inc/bdd.php";
@@ -25,7 +21,7 @@ require "inc/bdd.php";
 <html lang="fr">
   <head>
     <meta charset="utf-8">
-    <title> TechSolutions : espace salariés </title>
+    <title>TechSolutions : espace salariés</title>
     <link rel="stylesheet" href="css/Style.css">
   </head>
   <body>
@@ -46,12 +42,12 @@ require "inc/bdd.php";
 
     <h1>Espace salariés</h1>
 
-    <?php if ($clientConnecte) { ?>
+    <?php if (isset($_SESSION["client_id"])) { ?>
       <!-- Cas 1 : un client est connecté → on lui demande de se déconnecter d'abord -->
       <div class="connexionfond">
         <h3 style="text-align: center;">Vous êtes connecté à l'espace clients.</h3>
         <p style="text-align: center;">Déconnectez-vous pour accéder à l'espace salariés.</p>
-        <p style="text-align: center;"><a href="deconnexion.php">Se déconnecter</a></p>
+        <p style="text-align: center;"><a class="lien-cadre" href="deconnexion.php">Se déconnecter</a></p>
       </div>
     <?php } else { ?>
       <!-- Cas 2 : personne n'est connecté → formulaire de connexion (cadre bleu .connexionfond) -->

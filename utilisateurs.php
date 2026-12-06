@@ -29,7 +29,7 @@ $utilisateurs = $requete->fetchAll();
 <html lang="fr">
   <head>
     <meta charset="utf-8">
-    <title>« TechSolutions : gestion des utilisateurs »</title>
+    <title>TechSolutions : gestion des utilisateurs</title>
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
@@ -51,7 +51,7 @@ $utilisateurs = $requete->fetchAll();
     <p>« Les comptes du personnel »</p>
     <!-- count() compte le nombre de lignes du tableau $utilisateurs -->
     <p>nombres de comptes : <?php echo count($utilisateurs); ?> </p>
-    <a href="ajouter.php">Ajouter un compte</a>
+    <a class="lien-cadre" href="ajouter.php">Ajouter un compte</a>
 
     <!-- ===== Tableau des comptes ===== -->
     <table>
@@ -89,7 +89,7 @@ $utilisateurs = $requete->fetchAll();
         </tr>
       <?php } ?>
     </table>
-    <a href="espace.php">Retour à mon espace</a>
+    <a class="lien-cadre" href="espace.php">Retour à mon espace</a>
 
     <!-- Pied de page commun à tout le site -->
     <?php include "inc/pied.php"; ?>

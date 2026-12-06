@@ -13,19 +13,14 @@ if (isset($_SESSION["client_id"])) {
     exit;
 }
 
-// Un salarié (ou admin) connecté ne peut pas être client en même temps
-// (true si un salarié est connecté, false sinon)
-$salarieConnecte = isset($_SESSION["id"]);
-
-// Informations de l'entreprise et connexion à la base
+// Informations de l'entreprise
 include "inc/infos.php";
-require "inc/bdd.php";
 ?>
 <!DOCTYPE html>
 <html lang="fr">
   <head>
     <meta charset="utf-8">
-    <title> TechSolutions : espace clients </title>
+    <title>TechSolutions : espace clients</title>
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
@@ -46,12 +41,12 @@ require "inc/bdd.php";
 
     <h1>Espace clients</h1>
 
-    <?php if ($salarieConnecte) { ?>
+    <?php if (isset($_SESSION["id"])) { ?>
       <!-- Cas 1 : un salarié est connecté → on lui demande de se déconnecter d'abord -->
       <div class="connexionfond">
         <h3 style="text-align: center;">Vous êtes connecté à l'espace salariés.</h3>
         <p style="text-align: center;">Déconnectez-vous pour accéder à l'espace clients.</p>
-        <p style="text-align: center;"><a href="deconnexion.php">Se déconnecter</a></p>
+        <p style="text-align: center;"><a class="lien-cadre" href="deconnexion.php">Se déconnecter</a></p>
       </div>
     <?php } else { ?>
       <!-- Cas 2 : personne n'est connecté → formulaire de connexion (cadre bleu .connexionfond) -->
@@ -72,7 +67,7 @@ require "inc/bdd.php";
         </form>
       </div>
       <!-- Lien vers la création d'un compte client -->
-      <p style="text-align: center;">Pas encore de compte ? <a href="inscription-client.php">Créer un compte</a></p>
+      <p style="text-align: center;">Pas encore de compte ? <a class="lien-cadre" href="inscription-client.php">Créer un compte</a></p>
     <?php } ?>
 
     <!-- Pied de page commun à tout le site -->

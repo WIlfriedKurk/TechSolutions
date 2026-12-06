@@ -56,7 +56,7 @@ if (!$existant) {
 <html lang="fr">
   <head>
     <meta charset="utf-8">
-    <title>« TechSolutions : Ajouter un compte »</title>
+    <title>TechSolutions : ajouter un compte</title>
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
@@ -76,7 +76,7 @@ if (!$existant) {
 
     <h1>Ajouter un compte</h1>
     <p class="erreur">Cet identifiant est déjà utilisé.</p>
-    <a href="ajouter.php">Recommencer</a>
+    <a class="lien-cadre" href="ajouter.php">Recommencer</a>
 
     <!-- Pied de page commun à tout le site -->
     <?php include "inc/pied.php"; ?>
