@@ -1,136 +1,215 @@
+/*
+ * style.css : feuille de style commune à toutes les pages du site TechSolutions.
+ *
+ * Rappel :
+ *   nom      → vise une balise (ex. nav, p, table)
+ *   .nom     → vise une classe (ex. class="menu")
+ *   #nom     → vise un identifiant (ex. id="pied")
+ *   a > b    → vise b seulement s'il est directement dans a
+ *
+ * L'ordre des règles compte : à force égale, la dernière règle écrite l'emporte.
+ */
+
+
+/* ===================================================================
+   1. Menu de navigation (bandeau bleu en haut de chaque page)
+   =================================================================== */
+
+/* Le bandeau bleu foncé */
 nav {
-  background-color: #123c63;
-  padding: 12px 20px;
-  margin-top: 20px;
-  width: 100%;
+    background-color: #123c63;
+    padding: 12px 20px;
+    margin-top: 20px;
+    width: 100%;
 }
 
+/* Les liens du menu (pages où l'on n'est pas) */
 .lien-menu {
-  color: #ffffff;
-  font-weight: bold;
-  text-decoration: none;
-  background-color: #123c63;
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;          /* enlève le soulignement */
+    background-color: #123c63;
 }
+
+/* La liste du menu : logo et liens alignés sur une ligne */
 .menu {
-  display: flex;
-  text-align: center;
-  list-style: none;
-  align-items: center;
-  gap: 30px;
-  padding: 0;
-  margin: 0;
+    display: flex;                  /* met les éléments côte à côte */
+    text-align: center;
+    list-style: none;               /* enlève les puces de la liste */
+    align-items: center;            /* centre verticalement le logo et les liens */
+    gap: 30px;                      /* espace entre chaque élément */
+    padding: 0;
+    margin: 0;
 }
+
+
+/* ===================================================================
+   2. Pied de page et formulaires
+   =================================================================== */
+
+/* Pied de page (inc/pied.php) centré */
 #pied {
-    text-align: center; 
+    text-align: center;
 }
 
 .formulaire {
-    font-color: #c5ccd3;
+    font-color: #c5ccd3;            /* "font-color" n'existe pas en CSS : cette ligne n'a pas d'effet */
     padding: 10px 20px;
     max-width: 400px;
 }
+
 .input {
     width: 300px;
     padding: 8px;
-    font-color: #c5CCD3;
+    font-color: #c5CCD3;            /* "font-color" n'existe pas en CSS : cette ligne n'a pas d'effet */
 }
+
 .button {
     font-weight: bold;
     border: 0px;
     padding: 10px 20px;
 }
+
+/* Messages d'erreur en rouge */
 .erreur {
     color: #b03a2e;
     font-weight: bold;
 }
+
+/* Bouton "Supprimer" (gestion des comptes, messages) */
 .bouton-supprimer {
-  background-color: #b03a2e;
-  padding: 5px 12px;
+    background-color: #b03a2e;
+    padding: 5px 12px;
 }
-.indexfond{
-    margin: 0;
-    min-height: 100vh;
-    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
-}
-.servicesfond{
-    margin: 0;
-    min-height: 100vh;
-    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
-}
-.entreprisefond{
-    margin: 0;
-    min-height: 100vh;
-    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
-}
-.contactfond{
-    margin: 0;
-    min-height: 100vh;
-    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
-}
-.actualitefond{
-    margin: 0;
-    min-height: 100vh;
-    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
-}
-.espacesfond{
-    margin: 0;
-    min-height: 100vh;
-    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
-}
-.espacecfond{
+
+
+/* ===================================================================
+   3. Fonds des pages
+      Dégradé : bleu clair en haut (#009FE3) vers blanc (#ffffff)
+      min-height: 100vh → le fond prend au moins toute la hauteur de l'écran
+   =================================================================== */
+
+.indexfond {
     margin: 0;
     min-height: 100vh;
     background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
 }
 
-nav>h1 {
+.servicesfond {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
+}
+
+/* Page L'entreprise : fond gris clair uni */
+.entreprisefond {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #f4f5f7;
+}
+
+.contactfond {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
+}
+
+.actualitefond {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
+}
+
+/* Espace salariés */
+.espacesfond {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
+}
+
+/* Espace clients */
+.espacecfond {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #009FE3 5% , #ffffff 28% );
+}
+
+/* Un h1 placé directement dans le nav */
+nav > h1 {
     background-color: #208aae;
     display: inline-block;
-
 }
 
+
+/* ===================================================================
+   4. Tableaux (formules, horaires, comptes)
+   =================================================================== */
+
 table {
-    border-collapse: collapse;
+    border-collapse: collapse;      /* fusionne les bordures des cases */
     width: 50%;
     margin-top: 20px;
 }
+
+/* Cases d'en-tête : fond vert foncé, texte blanc */
 th {
     background-color: #015d63;
     color: #ffffff ;
     padding: 8px;
     border: 2px solid #000000;
 }
+
+/* Cases normales */
 td {
     text-align: center;
     color: #000000;
     padding: 8px;
-    font-color: #ffffff;
+    font-color: #ffffff;            /* "font-color" n'existe pas en CSS : cette ligne n'a pas d'effet */
     border: 2px solid #000000;
 }
+
+
+/* ===================================================================
+   5. Lien actif du menu et textes
+   =================================================================== */
+
+/* Le lien de la page sur laquelle on se trouve : fond vert foncé */
 .lien-actif {
-  color: #ffffff;
-  font-weight: bold;
-  text-decoration: none;
-  background-color: #015d63;
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+    background-color: #015d63;
 }
 
+/* Tous les paragraphes du site */
 p {
     font-size: 20px;
     line-height:1;
     color: #000000;
 }
 
+/* Liste de l'équipe */
 .equipe li {
     font-size: 20px;
 }
+
+
+/* ===================================================================
+   6. Cadres bleus des formulaires
+      max-width + margin: 0 auto → cadre limité en largeur et centré
+   =================================================================== */
+
+/* Connexion, inscription, modification des infos client */
 .connexionfond {
     background-color: #208aae;
     padding: 20px;
-    border-radius: 8px;
+    border-radius: 8px;             /* coins arrondis */
     max-width: 400px;
     margin: 0 auto;
     font-weight: bold;
 }
+
+/* Formulaire de contact, ajout d'un compte */
 .contactform {
     background-color: #208aae;
     padding: 20px;
@@ -139,16 +218,25 @@ p {
     font-weight: bold;
 }
 
-/* Liens de l'espace client et de l'espace salariés affichés comme des boutons */
+
+/* ===================================================================
+   7. Liens de l'espace client et de l'espace salariés affichés comme des boutons
+   =================================================================== */
+
+/* Espace client : les boutons côte à côte */
 .liens-espace {
     display: flex;
     gap: 15px;
     margin: 20px 0;
 }
+
+/* Le style des boutons
+   .espacesfond > p > a : liens de espace.php placés dans un <p>
+   .espacesfond > a     : lien de espace.php placé directement dans la page */
 .liens-espace a,
 .espacesfond > p > a,
 .espacesfond > a {
-    display: inline-block;
+    display: inline-block;          /* permet d'avoir un padding comme un bouton */
     background-color: #208aae;
     color: #ffffff;
     font-size: 16px;
@@ -157,8 +245,40 @@ p {
     padding: 10px 18px;
     border-radius: 8px;
 }
+
+/* Au survol de la souris (:hover) : le bouton devient vert foncé */
 .liens-espace a:hover,
 .espacesfond > p > a:hover,
 .espacesfond > a:hover {
     background-color: #015d63;
+}
+
+
+/* ===================================================================
+   8. Page L'entreprise : contenu centré, titres bleu foncé, texte simple
+      Toutes ces règles commencent par .page-entreprise :
+      elles ne touchent donc que cette page.
+   =================================================================== */
+
+/* Le bloc de contenu : 900px de large maximum, centré */
+.page-entreprise {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Titres en bleu foncé */
+.page-entreprise h1,
+.page-entreprise h2 {
+    color: #123c63;
+}
+
+/* "Une équipe à votre service depuis..." en italique bleu */
+.page-entreprise .sous-titre {
+    font-style: italic;
+    color: #208aae;
+}
+
+/* Trait bleu foncé au-dessus du pied de page */
+.page-entreprise #pied {
+    border-top: 3px solid #123c63;
 }

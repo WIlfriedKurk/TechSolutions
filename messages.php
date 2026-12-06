@@ -1,35 +1,43 @@
 <?php
+/*
+ * messages.php : liste des messages reçus par le formulaire de contact (réservée à l'administrateur).
+ * L'administrateur peut supprimer un message.
+ */
+
 session_start();
 
+// Page réservée aux personnes connectées...
 if (!isset($_SESSION["id"])) {
     header("Location: connexion.php");
     exit;
 }
+// ... et, parmi elles, à l'administrateur
 if ($_SESSION["role"] != "admin") {
     header("Location: espace.php");
     exit;
 }
 
+// Informations de l'entreprise et connexion à la base
 include "inc/infos.php";
 require "inc/bdd.php";
 
-// Actions : marquer comme lu / supprimer (en POST uniquement)
+// ===== Action : supprimer un message (en POST uniquement) =====
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
+    // (int) transforme l'id en nombre entier ; ?? 0 : si l'id manque, on prend 0
     $id = (int) ($_POST["id"] ?? 0);
-    $action = $_POST["action"] ?? "";
 
-    if ($action === "lu") {
-        $pdo->prepare("UPDATE messages SET lu = 1 WHERE id = ?")->execute([$id]);
-    } elseif ($action === "supprimer" && isset($_POST["confirmation"])) {
+    // Suppression, seulement si la case "Je confirme" est cochée
+    if (isset($_POST["confirmation"])) {
         $pdo->prepare("DELETE FROM messages WHERE id = ?")->execute([$id]);
     }
+    // On recharge la page pour afficher la liste à jour
     header("Location: messages.php");
     exit;
 }
 
-$requete = $pdo->query("SELECT * FROM messages ORDER BY lu ASC, date_envoi DESC");
+// ===== Lecture des messages, du plus récent au plus ancien (date_envoi DESC) =====
+$requete = $pdo->query("SELECT * FROM messages ORDER BY date_envoi DESC");
 $messages = $requete->fetchAll();
-$nonLus = count(array_filter($messages, function ($m) { return !$m["lu"]; }));
 ?>
 <!DOCTYPE html>
 <html lang="fr">
@@ -39,6 +47,8 @@ $nonLus = count(array_filter($messages, function ($m) { return !$m["lu"]; }));
     <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
+
+    <!-- ===== Menu de navigation ===== -->
     <nav>
       <ul class="menu">
         <h1><li><img src="images/logo.png"></li></h1>
@@ -52,36 +62,32 @@ $nonLus = count(array_filter($messages, function ($m) { return !$m["lu"]; }));
     </nav>
 
     <h1>Messages reçus</h1>
-    <p>Total : <?php echo count($messages); ?> (dont <?php echo $nonLus; ?> non lu<?php echo $nonLus > 1 ? "s" : ""; ?>)</p>
+    <!-- Nombre total de messages -->
+    <p>Total : <?php echo count($messages); ?></p>
 
     <?php if (empty($messages)) { ?>
       <p>Aucun message pour le moment.</p>
     <?php } ?>
 
+    <!-- ===== Un cadre par message ($m) ===== -->
     <?php foreach ($messages as $m) { ?>
       <div style="border:1px solid #999; padding:10px; margin-bottom:10px;">
+        <!-- Sujet du message -->
         <p>
-          <?php if (!$m["lu"]) { ?><strong>[NOUVEAU]</strong><?php } ?>
           <strong><?php echo htmlspecialchars($m["sujet"]); ?></strong>
         </p>
+        <!-- Expéditeur, e-mail cliquable (mailto:) et date au format jour/mois/année -->
         <p>
           De : <?php echo htmlspecialchars($m["nom"]); ?>
           (<a href="mailto:<?php echo htmlspecialchars($m["email"]); ?>"><?php echo htmlspecialchars($m["email"]); ?></a>)
           — le <?php echo date("d/m/Y à H:i", strtotime($m["date_envoi"])); ?>
         </p>
+        <!-- Texte du message ; nl2br() garde les retours à la ligne -->
         <p><?php echo nl2br(htmlspecialchars($m["message"])); ?></p>
 
-        <?php if (!$m["lu"]) { ?>
-          <form action="messages.php" method="post" style="display:inline;">
-            <input type="hidden" name="id" value="<?php echo (int) $m["id"]; ?>">
-            <input type="hidden" name="action" value="lu">
-            <button type="submit">Marquer comme lu</button>
-          </form>
-        <?php } ?>
-
+        <!-- Bouton "Supprimer", avec case de confirmation obligatoire -->
         <form action="messages.php" method="post" style="display:inline;">
           <input type="hidden" name="id" value="<?php echo (int) $m["id"]; ?>">
-          <input type="hidden" name="action" value="supprimer">
           <label>
             <input type="checkbox" name="confirmation" value="1" required> Je confirme
           </label>
@@ -92,8 +98,10 @@ $nonLus = count(array_filter($messages, function ($m) { return !$m["lu"]; }));
 
     <a href="utilisateurs.php">Gestion des utilisateurs</a> |
     <a href="espace.php">Retour à mon espace</a>
-<?php include "inc/pied.php"; ?>
 
-  </div>
+    <!-- Pied de page commun à tout le site -->
+    <?php include "inc/pied.php"; ?>
+
+    </div>
   </body>
 </html>
