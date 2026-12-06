@@ -19,7 +19,7 @@ require "inc/bdd.php";
    </head>
    <body>
    <nav>
-  <ul class="menu";>
+  <ul class="menu">
     <h1><li><img src="images/logo.png"></li></h1>
     <h1><li><a class="lien-menu" href="index.php">Accueil</a></li></h1>
     <h1><li><a class="lien-menu" href="services.php">Nos services</a></li></h1>
@@ -32,7 +32,8 @@ require "inc/bdd.php";
 </nav>
 
      <h1>Espace salariés</h1>
-     <h2>Connectez-vous avec votre identifiant</h2>
+      <div class="connexionfond">
+     <h3 style="text-align: center;">Se connecter à son compte</h3>
 <form action="verifier.php" method="post" class="formulaire" >
         <label for="identifiant">Identifiant</label><br>
         <input type="text" id="identifiant" name="identifiant" required>
@@ -45,5 +46,5 @@ require "inc/bdd.php";
         <button type="submit">Se connecter</button>
       </p>
     </form>
-</div>²
+</div>
     <?php include "inc/pied.php"; ?>

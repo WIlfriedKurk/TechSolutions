@@ -15,7 +15,7 @@ $equipe = $requete->fetchAll();
    <body>
     <div class="entreprisefond">
     <nav>
-     <ul class="menu";>
+     <ul class="menu">
     <h1><li><img src="images/logo.png"></li></h1>
     <h1><li><a class="lien-menu" href="index.php">Accueil</a></li></h1>
     <h1><li><a class="lien-menu" href="services.php">Nos services</a></li></h1>
@@ -26,8 +26,9 @@ $equipe = $requete->fetchAll();
     <h1><li><a class="lien-menu" href="client.php">Espace clients</a></li></h1>
   </ul>
 </nav>
+<h1 style="text-align: center;">Notre équipe</h1>
       <?php foreach ($equipe as $u) { ?>
-      <ul>
+      <ul class="equipe">
         <li><?php echo $u["prenom"]; ?> <?php echo $u["nom"]; ?> - <?php echo $u["service"]; ?></li>
       </ul>
       <?php } ?>

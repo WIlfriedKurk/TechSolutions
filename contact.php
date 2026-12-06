@@ -82,8 +82,10 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             <td valign="top">9h00 - 12h00</td>
           </tr>
         </table>
-        <h2>Ou écrivez-nous</h2>
-
+        <p>
+</p>
+<div class = contactform>
+        <h2>Une question ? Ecrivez-nous !</h2>
         <?php if ($succes) { ?>
           <p><strong>Merci ! Votre message a bien été envoyé.</strong></p>
         <?php } ?>
@@ -121,9 +123,6 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
           </div>
           <button type="submit">Envoyer</button>
         </form>
-        </div>
-      </div>
       <?php include "inc/pied.php"; ?>
-</div>
   </body>
 </html>

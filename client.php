@@ -1,9 +1,8 @@
-  
 <?php
 session_start();
 
-if (isset($_SESSION["id"])) {
-    header("Location: espace.php");
+if (isset($_SESSION["client_id"])) {
+    header("Location: espace-client.php");
     exit;
 }
 ?>
@@ -15,13 +14,12 @@ require "inc/bdd.php";
 <html lang="fr">
   <head>
     <meta charset="utf-8">
-     <title> TechSolutions : espace salariés </title>
-     <link rel="stylesheet" href="css/Style.css">
+     <title> TechSolutions : espace clients </title>
+     <link rel="stylesheet" href="css/style.css">
    </head>
-   <body>  
-  <div class="espacecfond">
+   <body>
    <nav>
-  <ul class="menu";>
+  <ul class="menu">
     <h1><li><img src="images/logo.png"></li></h1>
     <h1><li><a class="lien-menu" href="index.php">Accueil</a></li></h1>
     <h1><li><a class="lien-menu" href="services.php">Nos services</a></li></h1>
@@ -32,3 +30,23 @@ require "inc/bdd.php";
     <h1><li><a class="lien-actif" href="client.php">Espace clients</a></li></h1>
   </ul>
 </nav>
+
+     <h1>Espace clients</h1>
+      <div class="connexionfond">
+     <h3 style="text-align: center;">Se connecter à son compte</h3>
+<form action="verifier-client.php" method="post" class="formulaire" >
+        <label for="identifiant">Identifiant</label><br>
+        <input type="text" id="identifiant" name="identifiant" required>
+      </p>
+      <p>
+        <label for="motdepasse">Mot de passe</label><br>
+        <input type="password" id="motdepasse" name="motdepasse" required>
+      </p>
+      <p>
+        <button type="submit">Se connecter</button>
+      </p>
+    </form>
+</div>
+    <?php include "inc/pied.php"; ?>
+  </body>
+</html>

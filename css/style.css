@@ -18,8 +18,7 @@ nav {
   align-items: center;
   gap: 30px;
   padding: 0;
-  margin: 0
-  font-color: #;
+  margin: 0;
 }
 #pied {
     text-align: center; 
@@ -91,20 +90,22 @@ nav>h1 {
 }
 
 table {
-    border-collapse: double;
+    border-collapse: collapse;
     width: 50%;
     margin-top: 20px;
 }
 th {
     background-color: #015d63;
-    color: #000000 ;
+    color: #ffffff ;
     padding: 8px;
+    border: 2px solid #000000;
 }
 td {
     text-align: center;
     color: #000000;
     padding: 8px;
     font-color: #ffffff;
+    border: 2px solid #000000;
 }
 .lien-actif {
   color: #ffffff;
@@ -119,3 +120,45 @@ p {
     color: #000000;
 }
 
+.equipe li {
+    font-size: 20px;
+}
+.connexionfond {
+    background-color: #208aae;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 400px;
+    margin: 0 auto;
+    font-weight: bold;
+}
+.contactform {
+    background-color: #208aae;
+    padding: 20px;
+    max-width: 400px;
+    margin: 0 auto;
+    font-weight: bold;
+}
+
+/* Liens de l'espace client et de l'espace salariés affichés comme des boutons */
+.liens-espace {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+}
+.liens-espace a,
+.espacesfond > p > a,
+.espacesfond > a {
+    display: inline-block;
+    background-color: #208aae;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+}
+.liens-espace a:hover,
+.espacesfond > p > a:hover,
+.espacesfond > a:hover {
+    background-color: #015d63;
+}

@@ -17,7 +17,7 @@ $tva = 20;
    <body>
     <div class="servicesfond">
     <nav>
-     <ul class="menu";>
+     <ul class="menu">
     <h1><li><img src="images/logo.png"></li></h1>
     <h1><li><a class="lien-menu" href="index.php">Accueil</a></li></h1>
     <h1><li><a class="lien-actif" href="services.php">Nos services</a></li></h1>
